@@ -1,8 +1,8 @@
 {
-  "versionCode": 104,
-  "versionName": "2.6.7.70",
-  "notes": "v2.6.7.70 · 使用统计上报改国内直连\n\n· 【在线统计】内置使用统计心跳从被 DNS 污染的 Cloudflare workers.dev\n  改到腾讯云 CloudBase 国内直连地址，心跳可正常上报。只发机器码哈希+\n  平台+版本+时间，不含字幕/音频/明文机器码。打开「听音授权管理 v2.5.1」\n  的「使用统计」页即可看到实时在线人数、日活、版本分布。\n\n· 沿用 2.6.7.69 及之前全部能力（Gitee 国内兜底源、根治离开手表仍收音、\n  常用语、暂停省电、更快收到更新等），无变化。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.70/tingyin-2.6.7.70.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.70",
-  "size": 56022152
+  "versionCode": 105,
+  "versionName": "2.6.7.71",
+  "notes": "v2.6.7.71 · 手表镜像新增「下载手表版本」二维码\n\n· 设置 →「手表镜像」→「等待手表连接」下面新增蓝色文字链接\n  「下载手表版本 ›」，和「添加手表 / 重新配对」同款样式。\n· 点开弹出手表版下载二维码，用手机相机扫码即可打开下载页；\n  弹窗里的链接点一下可复制。二维码本地生成，不依赖联网服务。\n· 手表配对仍用 6 位码，配对流程没动；二维码只用于装手表 App。\n\n· 沿用 2.6.7.70 使用统计国内直连及之前全部能力，无变化。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.71/tingyin-2.6.7.71.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.71",
+  "size": 56235144
 }
