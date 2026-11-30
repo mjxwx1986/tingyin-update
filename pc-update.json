@@ -1,12 +1,12 @@
 {
-  "version": "1.0.54",
-  "tag": "tingyin-pc-v1.0.54",
-  "dirTag": "tingyin-pc-v1.0.54",
-  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.54/tingyin-pc-dir.zip",
-  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.54/tingyin-pc-dir.zip",
-  "dirSize": 80488068,
+  "version": "1.0.55",
+  "tag": "tingyin-pc-v1.0.55",
+  "dirTag": "tingyin-pc-v1.0.55",
+  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.55/tingyin-pc-dir.zip",
+  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.55/tingyin-pc-dir.zip",
+  "dirSize": 80491265,
   "legacy": true,
   "legacyNote": "单 EXE 版 v1.0.19 起停止发布，请下载目录版完整包手动迁移一次",
-  "notes": "PC 悬浮字幕 v1.0.54 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 使用统计上报改国内直连，授权管理 APP 能实时看到在线人数。\n\n## v1.0.54 更新了什么\n· **使用统计后端迁到国内**：v1.0.52 起内置的「在线人数」上报原本走 Cloudflare workers.dev，国内被 DNS 污染连不上，看板一直是空的。本版改走腾讯云 CloudBase 国内直连地址，心跳能正常上报，授权管理 APP（v2.5.1+）的「使用统计」页可实时看到在线人数、日活/月活、按端分布、版本分布、每条授权最后活跃时间。只上报机器码哈希 + 平台 + 版本 + 时间，不含字幕/音频/明文机器码。\n· 沿用 v1.0.53（根治外录漏字碎句）、v1.0.52（单字碎句过滤）及以前全部能力。\n\n## 怎么用\n· 点「更多 → 检查更新」升到 v1.0.54。\n· 想看统计：打开「听音授权管理」APP → 「使用统计」，地址已内置，打开即出数据。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.53） | 点程序里「更多 → 检查更新」，自动升到 v1.0.54，数据全保留 |\n| 新装 / 还在用单 EXE | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录覆盖一次；把旧 `models` 留在原地 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
-  "updated": 1796013935
+  "notes": "PC 悬浮字幕 v1.0.55 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 正式字幕优先在线识别，在线没反应自动回离线模型。\n\n## v1.0.55 更新了什么\n· **正式字幕优先走在线语音识别**：整句定稿先问云端代理（SiliconFlow XingChenASR-Diarize-V3.0），识别不到 / 超时 / 限流立刻回退本机 SenseVoice 离线模型，不影响收音和断句。预览灰字仍走离线，边说边出照旧。\n· **长句分片上传**：网关单请求约 100KB 上限，整句音频切成小片上传后在云端拼回；上游说话人编号已去掉，字幕不会出现「1:」前缀。\n· **换接口不用发新版**：在「听音授权管理 → 在线接口」里改上游地址 / 模型 / Key 即可；Key 只存云端，电脑版和手机版都不带 Key。\n· 沿用 v1.0.54（统计改国内直连）及以前全部能力。\n\n## 怎么用\n· 点「更多 → 检查更新」升到 v1.0.55。\n· 想换在线接口：打开「听音授权管理」APP → 「在线接口」，保存后客户端最迟 5 分钟自动切换。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.54） | 点程序里「更多 → 检查更新」，自动升到 v1.0.55，数据全保留 |\n| 新装 / 还在用单 EXE | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录覆盖一次；把旧 `models` 留在原地 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
+  "updated": 1796032283
 }
