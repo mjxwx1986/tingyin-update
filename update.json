@@ -1,8 +1,8 @@
 {
-  "versionCode": 103,
-  "versionName": "2.6.7.69",
-  "notes": "v2.6.7.69 · 更新下载新增 Gitee 国内兜底源，剔除慢速代理\n\n· 【更新更快更稳】检查更新和下载 APK 都新增 Gitee 国内直连源：\n  1) 更新清单优先从 Gitee 拉（国内直连快），GitHub 两条实时源并行兜底；\n  2) 下载 APK 时自动测速选最快线路，Gitee 直链放最后兜底，\n     GitHub 与代理全挂时仍能升级；\n  3) 剔除实测慢且常缓存旧版的 gh-proxy.com 代理。\n\n· 沿用 2.6.7.68 及之前全部能力（根治离开手表仍收音、常用语、暂停省电、\n  更快收到更新等），无变化。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.69/tingyin-2.6.7.69.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.69",
+  "versionCode": 104,
+  "versionName": "2.6.7.70",
+  "notes": "v2.6.7.70 · 使用统计上报改国内直连\n\n· 【在线统计】内置使用统计心跳从被 DNS 污染的 Cloudflare workers.dev\n  改到腾讯云 CloudBase 国内直连地址，心跳可正常上报。只发机器码哈希+\n  平台+版本+时间，不含字幕/音频/明文机器码。打开「听音授权管理 v2.5.1」\n  的「使用统计」页即可看到实时在线人数、日活、版本分布。\n\n· 沿用 2.6.7.69 及之前全部能力（Gitee 国内兜底源、根治离开手表仍收音、\n  常用语、暂停省电、更快收到更新等），无变化。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.70/tingyin-2.6.7.70.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.70",
   "size": 56022152
 }
