@@ -1,12 +1,12 @@
 {
-  "version": "1.0.59",
-  "tag": "tingyin-pc-v1.0.59",
-  "dirTag": "tingyin-pc-v1.0.59",
-  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.59/tingyin-pc-dir.zip",
-  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.59/tingyin-pc-dir.zip",
-  "dirSize": 80503408,
+  "version": "1.0.60",
+  "tag": "tingyin-pc-v1.0.60",
+  "dirTag": "tingyin-pc-v1.0.60",
+  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.60/tingyin-pc-dir.zip",
+  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.60/tingyin-pc-dir.zip",
+  "dirSize": 80504956,
   "legacy": true,
   "legacyNote": "单 EXE 版 v1.0.19 起停止发布，请下载目录版完整包手动迁移一次",
-  "notes": "PC 悬浮字幕 v1.0.59 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 修复「更新缓存塞满 C 盘」：临时解包改到安装盘，更新后、启动时都会清理。\n\n## v1.0.59 更新了什么\n· **更新不再吃 C 盘**：旧版每次「检查更新」都会在系统临时目录（C 盘）留下一份约 200MB 的完整解包，且从不删除；日积月累可达数 GB。本版把更新临时目录改到程序安装盘，替换成功后立即清理，启动时还会自动清掉历史残留。\n· 沿用 v1.0.58（打开听音自动关闭 Windows 麦克风增强）及以前全部能力；窗口设置、字幕历史、授权缓存与已下载资源升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.58） | 点程序里「更多 → 检查更新」，自动升到 v1.0.59，数据全保留 |\n| 新装 / 还在用单 EXE | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录覆盖一次；把旧 `models` 留在原地 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
-  "updated": 1796177394
+  "notes": "PC 悬浮字幕 v1.0.60 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 在线识别改成电脑直连，不再绕云端中转；Key 只放你本机，不进程序。\n\n## v1.0.60 更新了什么\n· **在线识别直连**：以前每句识别都要多过一层云端服务，那一层的免费额度一用尽就整体停服，在线识别跟着一起断。现在电脑直接连语音服务上游，少一跳、更快，也不会因为中转停服而整个失效。\n· **Key 只放本机**：安装目录下的 `asr_direct.json`，不写进程序、不随安装包发出，别人拷走 exe 也用不了你的在线识别。程序每 60 秒重读该文件，换 Key、换模型名、换接口地址都自动生效，**不用重启、不用重新装、不用点检查更新**。\n· **出问题自动回退离线**：Key 失效、额度不足、模型名写错时，本次运行内直接关掉在线、只走本地离线模型，不再每句白等十几秒；日志会写一次明确原因。改回正确的 Key / 模型名后 60 秒内自动恢复。\n· 沿用 v1.0.59（更新缓存不再占 C 盘）、v1.0.58（自动关闭系统麦克风增强）及以前全部能力；窗口设置、字幕历史、授权缓存与已下载资源升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.59） | 点程序里「更多 → 检查更新」，自动升到 v1.0.60，数据全保留；`asr_direct.json` 也不会被覆盖 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录；再把 `asr_direct.json` 放一份到安装目录（没有就先纯离线跑，字幕照样出） |\n\n## 关于在线识别配置\n安装目录下 `asr_direct.json`，四个字段都可改：\n```json\n{ \"key\": \"sk-...\", \"model\": \"XingChenAGI/XingChenASR-V3.2-Ultra\",\n  \"base\": \"https://api.siliconflow.cn/v1\", \"enabled\": true }\n```\n`enabled: false` 即彻底关掉在线、只用离线模型。\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
+  "updated": 1796183257
 }
