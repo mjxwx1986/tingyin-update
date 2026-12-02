@@ -1,12 +1,12 @@
 {
-  "version": "1.0.63",
-  "tag": "tingyin-pc-v1.0.63",
-  "dirTag": "tingyin-pc-v1.0.63",
-  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.63/tingyin-pc-dir.zip",
-  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.63/tingyin-pc-dir.zip",
-  "dirSize": 80509779,
+  "version": "1.0.64",
+  "tag": "tingyin-pc-v1.0.64",
+  "dirTag": "tingyin-pc-v1.0.64",
+  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.64/tingyin-pc-dir.zip",
+  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.64/tingyin-pc-dir.zip",
+  "dirSize": 80510477,
   "legacy": true,
   "legacyNote": "单 EXE 版 v1.0.19 起停止发布，请下载目录版完整包手动迁移一次",
-  "notes": "PC 悬浮字幕 v1.0.63 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 使用统计心跳从每 5 分钟一次改为每 6 小时一次，降低云端资源消耗。\n\n## v1.0.63 更新了什么\n· **统计心跳降到 6 小时一次**：后台只上报机器码哈希 / 平台 / 版本，用于统计在线人数，不影响字幕识别、授权和任何功能；云端资源点不再被频繁心跳消耗。\n· 沿用 v1.0.62（移除在线识别设置入口）、v1.0.61（在线识别云端统一配置）、v1.0.60（电脑直连）及以前全部能力；窗口设置、字幕历史、授权缓存与已下载资源升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.62） | 点程序里「更多 → 检查更新」，自动升到 v1.0.63，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；在线识别的 Key 会自动从云端同步，无需填写 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
-  "updated": 1796196238
+  "notes": "PC 悬浮字幕 v1.0.64 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 在线识别的云端配置改为 AES 加密下发，公开仓库不再明文存 Key / 模型名。\n\n## v1.0.64 更新了什么\n· **云端配置 AES 加密**：接口 Key / 模型名加密后下发，公开仓库里不再以明文出现；升级后无需任何设置，1 小时内自动同步。注意这只是防「随手被搜到」，不是防逆向。\n· 沿用 v1.0.63（统计心跳 6 小时）、v1.0.62（移除在线识别设置入口）、v1.0.61（在线识别云端统一配置）、v1.0.60（电脑直连）及以前全部能力；窗口设置、字幕历史、授权缓存与已下载资源升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.63） | 点程序里「更多 → 检查更新」，自动升到 v1.0.64，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；在线识别的 Key 会自动从云端同步，无需填写 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
+  "updated": 1796201209
 }
