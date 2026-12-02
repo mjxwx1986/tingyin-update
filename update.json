@@ -1,8 +1,8 @@
 {
-  "versionCode": 111,
-  "versionName": "2.6.7.77",
-  "notes": "v2.6.7.77 · 移除设置里的「在线识别」界面\n\n· 设置里不再有「在线识别」分组，也不再显示 / 修改 Key 和模型名。\n· 在线识别照常工作：Key / 模型名继续由作者云端统一配置，\n  打开 App 自动同步一次，之后每小时同步，不用你填任何东西。\n· 失败仍会自动回退本机离线模型，字幕不会中断。\n· 沿用 v2.6.7.76 及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.77/tingyin-2.6.7.77.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.77",
+  "versionCode": 112,
+  "versionName": "2.6.7.78",
+  "notes": "v2.6.7.78 · 使用统计心跳改为 6 小时一次\n\n· 后台统计心跳从每 5 分钟一次改为每 6 小时一次，\n  只上报机器码哈希 / 平台 / 版本，用于统计在线人数。\n· 不影响字幕识别、授权、手表配对和任何功能，无需任何设置。\n· 沿用 v2.6.7.77 及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.78/tingyin-2.6.7.78.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.78",
   "size": 56251528
 }
