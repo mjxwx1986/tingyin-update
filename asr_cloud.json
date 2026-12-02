@@ -1,0 +1,9 @@
+{
+  "rev": 1,
+  "enabled": true,
+  "model": "XingChenAGI/XingChenASR-V3.2-Ultra",
+  "base": "https://api.siliconflow.cn/v1",
+  "k": "c2stYWp0bXd6bG9vY2txbnVlYXNqZG1tcWh3b3pmaXVncG1zbWtic2Ntd3BkbmxoY213",
+  "updated": "2026-12-02 12:18:03",
+  "note": "作者改这里，客户端 1 小时内自动生效；rev 必须递增"
+}
