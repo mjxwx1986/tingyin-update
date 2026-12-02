@@ -1,8 +1,8 @@
 {
-  "versionCode": 113,
-  "versionName": "2.6.7.79",
-  "notes": "v2.6.7.79 · 云端配置 AES 加密下发\n\n· 在线识别的 Key / 模型名改为 AES 加密下发，\n  公开仓库里不再以明文出现；升级后无需任何设置，\n  1 小时内自动同步。这只是防随手被搜到，不是防逆向。\n· 不影响字幕识别、授权、手表配对和任何功能。\n· 沿用 v2.6.7.78 及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.79/tingyin-2.6.7.79.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.79",
-  "size": 56251528
+  "versionCode": 114,
+  "versionName": "2.6.7.80",
+  "notes": "v2.6.7.80 · 开启代码混淆（R8）\n\n· 安装包开启代码混淆，增加逆向难度；\n  已完整保护离线识别的 JNI 接口、通知与手表组件，\n  字幕识别、授权、手表镜像等功能与上一版完全一致。\n· 沿用 v2.6.7.79（云端配置 AES 加密）及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.80/tingyin-2.6.7.80.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.80",
+  "size": 55415944
 }
