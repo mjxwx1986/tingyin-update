@@ -1,12 +1,12 @@
 {
-  "version": "1.0.60",
-  "tag": "tingyin-pc-v1.0.60",
-  "dirTag": "tingyin-pc-v1.0.60",
-  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.60/tingyin-pc-dir.zip",
-  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.60/tingyin-pc-dir.zip",
-  "dirSize": 80504956,
+  "version": "1.0.61",
+  "tag": "tingyin-pc-v1.0.61",
+  "dirTag": "tingyin-pc-v1.0.61",
+  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.61/tingyin-pc-dir.zip",
+  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.61/tingyin-pc-dir.zip",
+  "dirSize": 80516340,
   "legacy": true,
   "legacyNote": "单 EXE 版 v1.0.19 起停止发布，请下载目录版完整包手动迁移一次",
-  "notes": "PC 悬浮字幕 v1.0.60 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 在线识别改成电脑直连，不再绕云端中转；Key 只放你本机，不进程序。\n\n## v1.0.60 更新了什么\n· **在线识别直连**：以前每句识别都要多过一层云端服务，那一层的免费额度一用尽就整体停服，在线识别跟着一起断。现在电脑直接连语音服务上游，少一跳、更快，也不会因为中转停服而整个失效。\n· **Key 只放本机**：安装目录下的 `asr_direct.json`，不写进程序、不随安装包发出，别人拷走 exe 也用不了你的在线识别。程序每 60 秒重读该文件，换 Key、换模型名、换接口地址都自动生效，**不用重启、不用重新装、不用点检查更新**。\n· **出问题自动回退离线**：Key 失效、额度不足、模型名写错时，本次运行内直接关掉在线、只走本地离线模型，不再每句白等十几秒；日志会写一次明确原因。改回正确的 Key / 模型名后 60 秒内自动恢复。\n· 沿用 v1.0.59（更新缓存不再占 C 盘）、v1.0.58（自动关闭系统麦克风增强）及以前全部能力；窗口设置、字幕历史、授权缓存与已下载资源升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.59） | 点程序里「更多 → 检查更新」，自动升到 v1.0.60，数据全保留；`asr_direct.json` 也不会被覆盖 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录；再把 `asr_direct.json` 放一份到安装目录（没有就先纯离线跑，字幕照样出） |\n\n## 关于在线识别配置\n安装目录下 `asr_direct.json`，四个字段都可改：\n```json\n{ \"key\": \"sk-...\", \"model\": \"XingChenAGI/XingChenASR-V3.2-Ultra\",\n  \"base\": \"https://api.siliconflow.cn/v1\", \"enabled\": true }\n```\n`enabled: false` 即彻底关掉在线、只用离线模型。\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
-  "updated": 1796183257
+  "notes": "PC 悬浮字幕 v1.0.61 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 在线识别的 Key / 模型名改成云端统一配置：作者改一次，所有电脑 1 小时内自动跟着改。\n\n## v1.0.61 更新了什么\n· **云端统一配置**：以前换 Key 要每台电脑改一次 `asr_direct.json`；现在只在仓库改一次 `asr_cloud.json`，所有电脑 1 小时内自动跟着改，不用重装、不用逐台操作。语音仍由本机直连上游，云端只下发几十字节配置，不中转音频、不额外花钱。\n· **「更多 → 在线识别设置…」界面入口**：启用开关、Key（默认打码、可勾选看明文）、模型下拉、接口地址，外加「测试 Key」按钮（真发 1 秒测试音频，Key 错了会直接说明是 401 无效还是欠费）。\n· **跟随云端 / 立即同步**：设置里可随时手动同步一次；自己手动填过 Key / 模型会自动固定为本机，不会被云端覆盖，想恢复跟随勾上保存即可。\n· 沿用 v1.0.60（电脑直连）、v1.0.59（更新缓存不占 C 盘）及以前全部能力；窗口设置、字幕历史、授权缓存与已下载资源升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.60） | 点程序里「更多 → 检查更新」，自动升到 v1.0.61，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；在线识别的 Key 会自动从云端同步，无需填写 |\n\n## 关于在线识别配置\n默认跟随云端，不用填任何东西。想固定用自己本机的 Key：\n安装目录下 `asr_direct.json` 加 `\"pin\": true`，或在「更多 → 在线识别设置…」里填 Key 保存（会自动固定）。\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
+  "updated": 1796185708
 }
