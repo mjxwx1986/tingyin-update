@@ -1,8 +1,8 @@
 {
-  "versionCode": 110,
-  "versionName": "2.6.7.76",
-  "notes": "v2.6.7.76 · 在线识别的 Key / 模型名改成云端统一配置\n\n· 以后换 Key、换模型，所有手机 1 小时内自动跟着改，不用重装、不用再逐台粘贴。\n· 设置 → 在线识别 新增「跟随云端」开关和「从云端同步」；默认跟随云端。\n· 自己手动填过 Key 的不会被覆盖（自动固定为本机），想恢复跟随把开关打开即可。\n· 语音仍由手机直连上游转写，云端只下发几十字节配置，不中转音频、不额外花钱。\n· 沿用 v2.6.7.75 及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。\n· 2.6.7.75 已经填过 Key 的，升级后不用任何操作；没填过的，\n  打开 App 几秒内会自动同步到云端配置。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.76/tingyin-2.6.7.76.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.76",
+  "versionCode": 111,
+  "versionName": "2.6.7.77",
+  "notes": "v2.6.7.77 · 移除设置里的「在线识别」界面\n\n· 设置里不再有「在线识别」分组，也不再显示 / 修改 Key 和模型名。\n· 在线识别照常工作：Key / 模型名继续由作者云端统一配置，\n  打开 App 自动同步一次，之后每小时同步，不用你填任何东西。\n· 失败仍会自动回退本机离线模型，字幕不会中断。\n· 沿用 v2.6.7.76 及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.77/tingyin-2.6.7.77.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.77",
   "size": 56251528
 }
