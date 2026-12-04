@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "2.6.7.80",
-  "notes": "v2.6.7.80 · 开启代码混淆（R8）\n\n· 安装包开启代码混淆，增加逆向难度；\n  已完整保护离线识别的 JNI 接口、通知与手表组件，\n  字幕识别、授权、手表镜像等功能与上一版完全一致。\n· 沿用 v2.6.7.79（云端配置 AES 加密）及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.80/tingyin-2.6.7.80.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.80",
+  "versionCode": 115,
+  "versionName": "2.6.7.81",
+  "notes": "v2.6.7.81 · 修复深色模式字幕看不清\n\n· 修复深色模式下未区分说话人的字幕气泡显示成白底白字、\n  几乎看不清的问题，现在气泡与界面配色一致，清晰可读。\n· 沿用 v2.6.7.80（代码混淆 R8）及之前全部能力，\n  字幕识别、授权、手表镜像等功能不变。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.81/tingyin-2.6.7.81.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.81",
   "size": 55415944
 }
