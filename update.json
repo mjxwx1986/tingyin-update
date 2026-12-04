@@ -1,8 +1,8 @@
 {
-  "versionCode": 115,
-  "versionName": "2.6.7.81",
-  "notes": "v2.6.7.81 · 修复深色模式字幕看不清\n\n· 修复深色模式下未区分说话人的字幕气泡显示成白底白字、\n  几乎看不清的问题，现在气泡与界面配色一致，清晰可读。\n· 沿用 v2.6.7.80（代码混淆 R8）及之前全部能力，\n  字幕识别、授权、手表镜像等功能不变。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.81/tingyin-2.6.7.81.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.81",
-  "size": 55415944
+  "versionCode": 116,
+  "versionName": "2.6.7.82",
+  "notes": "v2.6.7.82 · 译文配色优化，不再刺眼\n\n· 翻译结果改为普通正文色（浅色模式近黑、深色模式亮白），\n  原文降为灰色作对照，主次更分明，大段译文看着更舒服。\n· 沿用 v2.6.7.81（深色模式字幕修复）、v2.6.7.80（代码混淆 R8）\n  及之前全部能力，字幕识别、授权、手表镜像等功能不变。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.82/tingyin-2.6.7.82.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.82",
+  "size": 55415948
 }
