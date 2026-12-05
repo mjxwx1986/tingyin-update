@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "2.6.7.84",
-  "notes": "v2.6.7.84 · 深色模式按钮文字提亮\n\n· 深色模式下顶部「设置 / 距离 / 历史」改为亮蓝色、底衬同步提亮，\n  不再和深色背景糊在一起看不清。\n· 设置页里的蓝色链接、多选栏的「取消 / 全选」一并提亮；\n  浅色模式颜色保持原样。\n· 沿用 v2.6.7.83（深色模式开关）、v2.6.7.82（译文配色优化）\n  及之前全部能力，字幕识别、授权、手表镜像等功能不变。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.84/tingyin-2.6.7.84.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.84",
+  "versionCode": 119,
+  "versionName": "2.6.7.85",
+  "notes": "v2.6.7.85 · 修复深色模式弹窗文字看不见\n\n· 深色模式下「发现新版本」等弹窗改成深色底、浅色字，\n  更新说明整段不再白底浅字糊成一片；其他弹窗一并统一。\n· 沿用 v2.6.7.84：深色模式下顶部「设置 / 距离 / 历史」改为亮蓝，\n  设置页蓝色链接、多选栏「取消 / 全选」同步提亮。\n· 浅色模式外观保持原样，字幕识别、授权、手表镜像等功能不变。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.85/tingyin-2.6.7.85.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.85",
   "size": 55415944
 }
