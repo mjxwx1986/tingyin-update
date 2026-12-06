@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "2.6.7.86",
-  "notes": "v2.6.7.86 · 修复说完一句出字太慢\n\n· 定位到根因：正式字幕要等在线识别返回才显示，网络慢时最长要等 25 秒，\n  而且解码是单线程，一条慢请求会把后面每一句都堵住。\n· 改为「离线先出字，在线结果回来后原地更正这一句」，\n  说完立刻能看到字；在线失败就保持离线结果，不再干等。\n· 译文请求超时同步缩短（15 秒 → 8 秒），译文出得更及时。\n· 沿用 v2.6.7.85（深色模式弹窗修复）及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.86/tingyin-2.6.7.86.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.86",
+  "versionCode": 121,
+  "versionName": "2.6.7.87",
+  "notes": "v2.6.7.87 · 修复深色模式下载弹窗字看不清\n\n· 下载更新包时的进度弹窗，百分比 / 速度 / 说明文字是代码动态创建的，\n  上一版改成深色弹窗后没跟着变色，成了深底深字。现已跟随主题上色，\n  进度条也同步染色；浅色模式外观不变。\n· 同时修复「检查更新收不到新版」：Gitee 国内兜底清单/安装包此前停在 v74，\n  当 GitHub 加速线路不可达时会漏报新版，现已同步到最新版。\n· 沿用 v2.6.7.86（修复出字慢）及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.87/tingyin-2.6.7.87.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.87",
   "size": 55415944
 }
