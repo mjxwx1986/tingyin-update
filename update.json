@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "2.6.7.87",
-  "notes": "v2.6.7.87 · 修复深色模式下载弹窗字看不清\n\n· 下载更新包时的进度弹窗，百分比 / 速度 / 说明文字是代码动态创建的，\n  上一版改成深色弹窗后没跟着变色，成了深底深字。现已跟随主题上色，\n  进度条也同步染色；浅色模式外观不变。\n· 同时修复「检查更新收不到新版」：Gitee 国内兜底清单/安装包此前停在 v74，\n  当 GitHub 加速线路不可达时会漏报新版，现已同步到最新版。\n· 沿用 v2.6.7.86（修复出字慢）及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.87/tingyin-2.6.7.87.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.87",
+  "versionCode": 122,
+  "versionName": "2.6.7.88",
+  "notes": "v2.6.7.88 · 修复「明明有声音却一条字幕都不出」\n\n· 上一版把正式字幕改成离线先出后，离线小模型在远距离、嘈杂、带口音\n  的场景下经常识别不出字，这时整句被直接丢掉，在线强模型没机会上场，\n  就出现了「一直在说话、屏幕上却只有零星预览字」的情况。\n· 现在离线识别不出时，自动请在线模型兜底出字（约 1~2 秒），\n  在线也没结果才放弃；在线可用时字幕恢复到和以前一样能出全。\n· 沿用 v2.6.7.87（深色下载弹窗配色）及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.88/tingyin-2.6.7.88.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.88",
   "size": 55415944
 }
