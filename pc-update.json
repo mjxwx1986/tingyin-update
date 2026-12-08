@@ -1,12 +1,12 @@
 {
-  "version": "1.0.67",
-  "tag": "tingyin-pc-v1.0.67",
-  "dirTag": "tingyin-pc-v1.0.67",
-  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.67/tingyin-pc-dir.zip",
-  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.67/tingyin-pc-dir.zip",
-  "dirSize": 80503750,
+  "version": "1.0.68",
+  "tag": "tingyin-pc-v1.0.68",
+  "dirTag": "tingyin-pc-v1.0.68",
+  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.68/tingyin-pc-dir.zip",
+  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.68/tingyin-pc-dir.zip",
+  "dirSize": 80504200,
   "legacy": true,
   "legacyNote": "单 EXE 版 v1.0.19 起停止发布，请下载目录版完整包手动迁移一次",
-  "notes": "PC 悬浮字幕 v1.0.67 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 在线语音识别已彻底移除：字幕只走本地离线 SenseVoice，不联网、不等在线结果。\n\n## v1.0.67 更新了什么\n· **删除在线语音识别**：不再向在线语音服务发请求，也不再拉取云端 ASR 配置；没有 Key、没有模型名下发、没有在线更正/兜底，字幕完全由本地模型生成。\n· **断网联网表现一致**：说完一句直接出本地识别结果，不会出现在线结果晚到后改字、也不会因为网络慢卡住或改动译文。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响，仍按原来的开关使用。\n· 沿用 v1.0.59 及以前的全部能力；窗口设置、字幕历史、授权缓存与已下载资源升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.66） | 点程序里「更多 → 检查更新」，自动升到 v1.0.67，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；首次启动会自动下载约 240MB 离线中文模型 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
-  "updated": 1796712009
+  "notes": "PC 悬浮字幕 v1.0.68 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 纯离线识别的准确率小优化：数字漏字兜底修复。\n\n## v1.0.68 更新了什么\n· **数字漏字兜底**：此前定句若把「2016」听成「201」，预览里更完整的文本用不上；\n  现在定句只是预览的漏字碎片时，会自动采用更完整的预览文本。\n· **只认漏字、不认改字**：汉字与数字都参与漏字判定；「2016」vs「2017」这类\n  尾数被改的情况不会被误判，不会把正确的字幕改错。\n· 仍然是纯离线：不联网请求语音服务、不拉云端配置，断网联网表现一致。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.67） | 点程序里「更多 → 检查更新」，自动升到 v1.0.68，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；首次启动会自动下载约 240MB 离线中文模型 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
+  "updated": 1796716832
 }
