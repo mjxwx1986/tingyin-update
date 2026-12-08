@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "2.6.7.90",
-  "notes": "v2.6.7.90 · 移除在线语音识别\n\n· 已彻底删除 SiliconFlow / XingChenASR 在线识别通道：字幕不再联网请求语音服务，\n  也不再拉取云端 ASR 配置，打开即用、完全走本地离线 SenseVoice 模型。\n· 预览灰字和正式字幕都由本地模型生成，断网和联网表现一致；不会出现在线\n  结果晚到后改字、也不会因为网络慢卡住出字。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响，仍按原来的开关使用。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.90/tingyin-2.6.7.90.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.90",
+  "versionCode": 125,
+  "versionName": "2.6.7.91",
+  "notes": "v2.6.7.91 · 离线识别准确率优化\n\n· 修复预览兜底对数字的漏判：此前定句把「2016」听成「201」时，预览里更完整的\n  文本用不上；现在定句只是预览的漏字碎片时，会自动采用更完整的预览文本。\n· 汉字与数字都参与漏字判定，且只认「漏字」不认「改字」——「2016」vs「2017」\n  这类尾数被改的情况不会被误判，不会把正确的字幕改错。\n· 仍然是纯离线：不联网请求语音服务、不拉云端配置，断网联网表现一致。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.91/tingyin-2.6.7.91.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.91",
   "size": 55399560
 }
