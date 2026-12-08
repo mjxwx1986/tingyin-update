@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "2.6.7.89",
-  "notes": "v2.6.7.89 · 出字提速（边说边出的灰字更快、更连贯）\n\n· 说话时的临时灰字从每 1.2 秒试一次改成每 0.6 秒，字冒得更快。\n· 短句合并攒字期间不再把灰字收起——以前字一闪就没、屏幕大片空白，\n  现在灰字一直保留到正式字幕落地才替换。\n· 一句话定稿后，排在队列里过期的预览解码直接跳过，把解码线程让给\n  正式字幕，减少说完一句后的等待。\n· 沿用 v2.6.7.88（离线识别不出时用在线兜底）及之前全部能力。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.89/tingyin-2.6.7.89.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.89",
-  "size": 55415944
+  "versionCode": 124,
+  "versionName": "2.6.7.90",
+  "notes": "v2.6.7.90 · 移除在线语音识别\n\n· 已彻底删除 SiliconFlow / XingChenASR 在线识别通道：字幕不再联网请求语音服务，\n  也不再拉取云端 ASR 配置，打开即用、完全走本地离线 SenseVoice 模型。\n· 预览灰字和正式字幕都由本地模型生成，断网和联网表现一致；不会出现在线\n  结果晚到后改字、也不会因为网络慢卡住出字。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响，仍按原来的开关使用。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.90/tingyin-2.6.7.90.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.90",
+  "size": 55399560
 }
