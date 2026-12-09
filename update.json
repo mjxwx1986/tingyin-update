@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "2.6.7.91",
-  "notes": "v2.6.7.91 · 离线识别准确率优化\n\n· 修复预览兜底对数字的漏判：此前定句把「2016」听成「201」时，预览里更完整的\n  文本用不上；现在定句只是预览的漏字碎片时，会自动采用更完整的预览文本。\n· 汉字与数字都参与漏字判定，且只认「漏字」不认「改字」——「2016」vs「2017」\n  这类尾数被改的情况不会被误判，不会把正确的字幕改错。\n· 仍然是纯离线：不联网请求语音服务、不拉云端配置，断网联网表现一致。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.91/tingyin-2.6.7.91.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.91",
+  "versionCode": 126,
+  "versionName": "2.6.7.92",
+  "notes": "v2.6.7.92 · 修复连续说话很久没字幕\n\n· 去掉预览灰字的 6 秒上限：说满 6 秒后改为滚动取最近 6 秒持续刷新，\n  灰字不再定格；连说不停顿时屏幕一直有反应。\n· VAD 强制断句上限从 12 秒缩短到 7 秒：一个人连说不停顿时更早断句出字。\n· 仍然是纯离线：不联网请求语音服务、不拉云端配置，断网联网表现一致。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.92/tingyin-2.6.7.92.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.92",
   "size": 55399560
 }
