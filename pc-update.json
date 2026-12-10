@@ -1,12 +1,12 @@
 {
-  "version": "1.0.69",
-  "tag": "tingyin-pc-v1.0.69",
-  "dirTag": "tingyin-pc-v1.0.69",
-  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.69/tingyin-pc-dir.zip",
-  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.69/tingyin-pc-dir.zip",
-  "dirSize": 80504365,
+  "version": "1.0.70",
+  "tag": "tingyin-pc-v1.0.70",
+  "dirTag": "tingyin-pc-v1.0.70",
+  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.70/tingyin-pc-dir.zip",
+  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.70/tingyin-pc-dir.zip",
+  "dirSize": 80504646,
   "legacy": true,
   "legacyNote": "单 EXE 版 v1.0.19 起停止发布，请下载目录版完整包手动迁移一次",
-  "notes": "PC 悬浮字幕 v1.0.69 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 修两个实测问题：翻历史看不到译文、连说很久没字幕。\n\n## v1.0.69 更新了什么\n· **翻历史看不到译文**：启动铺的最近 10 条历史、以及粤语/外语历史行，以前只显示原文、\n  即使本机译文缓存里已经翻好也不显示。现在会把已缓存的译文补挂到历史行下面，\n  且不会为历史行重新联网翻译、不重复计费。\n· **连续说话很久没字幕**：VAD 强制断句上限从 12 秒缩到 7 秒，一个人连说不停顿时更早\n  断句出字，不再出现长时间屏幕没反应。\n· 仍然是纯离线语音识别：不联网请求语音服务、不拉云端配置，断网联网表现一致。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.68） | 点程序里「更多 → 检查更新」，自动升到 v1.0.69，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；首次启动会自动下载约 240MB 离线中文模型 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
-  "updated": 1796785050
+  "notes": "PC 悬浮字幕 v1.0.70 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 修复「移动网络下点更新下载超级慢」。字幕/翻译/授权逻辑一行未动。\n\n## v1.0.70 更新了什么\n· **更新提速**：原来更新下载把 Gitee 国内直连排除在测速之外，且兜底地址写死成一个\n  404 旧附件，导致移动网络下只能走慢且频繁超时的 GitHub 代理。现在 Gitee 地址从\n  更新清单动态取（永远是当前最新版），和 GitHub 各线路一起现场测速、谁快走谁——\n  国内网络通常自动选中 Gitee，更新速度大幅提升。\n· 存量老客户端写死的 Gitee 兜底地址也已补成「快速通道」，覆盖安装新版后即可生效。\n· 字幕识别、翻译、授权一行未动；历史、设置、授权升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.69） | 点程序里「更多 → 检查更新」，自动升到 v1.0.70，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；首次启动会自动下载约 240MB 离线中文模型 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
+  "updated": 1796908667
 }
