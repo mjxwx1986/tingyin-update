@@ -1,12 +1,12 @@
 {
-  "version": "1.0.70",
-  "tag": "tingyin-pc-v1.0.70",
-  "dirTag": "tingyin-pc-v1.0.70",
-  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.70/tingyin-pc-dir.zip",
-  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.70/tingyin-pc-dir.zip",
-  "dirSize": 80504646,
+  "version": "1.0.71",
+  "tag": "tingyin-pc-v1.0.71",
+  "dirTag": "tingyin-pc-v1.0.71",
+  "dirZip": "https://github.com/mjxwx1986/tingyin-update/releases/download/tingyin-pc-v1.0.71/tingyin-pc-dir.zip",
+  "dirZipGitee": "https://gitee.com/mjxwx/tingyin-pc/releases/download/v1.0.71/tingyin-pc-dir.zip",
+  "dirSize": 80505444,
   "legacy": true,
   "legacyNote": "单 EXE 版 v1.0.19 起停止发布，请下载目录版完整包手动迁移一次",
-  "notes": "PC 悬浮字幕 v1.0.70 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 修复「移动网络下点更新下载超级慢」。字幕/翻译/授权逻辑一行未动。\n\n## v1.0.70 更新了什么\n· **更新提速**：原来更新下载把 Gitee 国内直连排除在测速之外，且兜底地址写死成一个\n  404 旧附件，导致移动网络下只能走慢且频繁超时的 GitHub 代理。现在 Gitee 地址从\n  更新清单动态取（永远是当前最新版），和 GitHub 各线路一起现场测速、谁快走谁——\n  国内网络通常自动选中 Gitee，更新速度大幅提升。\n· 存量老客户端写死的 Gitee 兜底地址也已补成「快速通道」，覆盖安装新版后即可生效。\n· 字幕识别、翻译、授权一行未动；历史、设置、授权升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.69） | 点程序里「更多 → 检查更新」，自动升到 v1.0.70，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；首次启动会自动下载约 240MB 离线中文模型 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
-  "updated": 1796908667
+  "notes": "PC 悬浮字幕 v1.0.71 —— **目录版单轨发布，单 EXE 正式作废**\n\n> 数字显示更准 + 修一类「正式字幕选错」。识别引擎/翻译/授权一行未动。\n\n## v1.0.71 更新了什么\n· **数字显示更准**：识别结果里「二零一六 / 二〇二六 / 一九九九」这类每位都是单个数字的\n  连续串，自动转成阿拉伯数字 2016 / 2026 / 1999，预览、正式字幕、历史统一生效。\n  「二十 / 一百 / 两个 / 一二三」这类口语不会被误转。\n· **修一类正式字幕选错**：只有当预览是段解码的漏字碎片时才改用更完整的段解码；\n  像「交值表 vs 交接表」这种各错各的同音字不再冒险替换，避免把对的换错。\n· 字幕识别引擎、翻译通道、授权激活一行未动；历史、设置、授权升级后全部保留。\n\n## 怎么装 / 怎么更新\n| 你的情况 | 怎么做 |\n|---|---|\n| 已经在用目录版（v1.0.19 ~ 1.0.70） | 点程序里「更多 → 检查更新」，自动升到 v1.0.71，数据全保留 |\n| 新装 / 换电脑 | 下载本页 `tingyin-pc-dir.zip`，解压到固定目录，打开即用；首次启动会自动下载约 240MB 离线中文模型 |\n\n## ⚠️ 老单 EXE 用户\n单 EXE 版不会再收到更新。授权、机器码、Ed25519 校验一行未动，已发出的授权不受影响。\n",
+  "updated": 1797582454
 }
