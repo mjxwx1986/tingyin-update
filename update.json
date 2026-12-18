@@ -1,8 +1,8 @@
 {
-  "versionCode": 126,
-  "versionName": "2.6.7.92",
-  "notes": "v2.6.7.92 · 修复连续说话很久没字幕\n\n· 去掉预览灰字的 6 秒上限：说满 6 秒后改为滚动取最近 6 秒持续刷新，\n  灰字不再定格；连说不停顿时屏幕一直有反应。\n· VAD 强制断句上限从 12 秒缩短到 7 秒：一个人连说不停顿时更早断句出字。\n· 仍然是纯离线：不联网请求语音服务、不拉云端配置，断网联网表现一致。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
-  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.92/tingyin-2.6.7.92.apk",
-  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.92",
+  "versionCode": 127,
+  "versionName": "2.6.7.93",
+  "notes": "v2.6.7.93 · 数字显示更准\n\n· 识别结果里「二零一六 / 二〇二六 / 一九九九」这类每位都是单个数字的连续串，\n  现在自动转成阿拉伯数字 2016 / 2026 / 1999，预览、正式字幕、历史统一生效。\n· 「二十 / 一百 / 两个 / 一二三」这类口语不会被误转。\n· 仍然是纯离线：不联网请求语音服务、不拉云端配置，断网联网表现一致。\n· 翻译通道（粤语 / 外语 → 普通话）与授权激活不受影响。\n\n· 升级：直接覆盖安装，签名证书与历代一致（b05f0ce5…7821e），\n  机器码、授权、手表配对、字幕历史、常用语全部保留。",
+  "apkUrl": "https://github.com/mjxwx1986/tingyin-update/releases/download/v2.6.7.93/tingyin-2.6.7.93.apk",
+  "pageUrl": "https://github.com/mjxwx1986/tingyin-update/releases/tag/v2.6.7.93",
   "size": 55399560
 }
